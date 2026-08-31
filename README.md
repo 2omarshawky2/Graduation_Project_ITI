@@ -28,10 +28,10 @@ The app demonstrates a complete e-commerce flow, focusing on clean architecture,
 ## 📸 Screenshots
 
 | Login Screen | Home Screen | Product Details | Cart Screen |
-| <img width="575" height="1280" alt="Login" src="https://github.com/user-attachments/assets/762ff76e-926d-49a6-b76d-4ae488fe9b22" /> 
-| <img width="575" height="1280" alt="Home" src="https://github.com/user-attachments/assets/6e18b3c6-c272-4c66-8a05-629724fd7a96" /> 
-| <img width="575" height="1280" alt="Details" src="https://github.com/user-attachments/assets/6c7835b3-f073-42fc-bbc8-6dd70a4a5d97" />
-| <img width="575" height="1280" alt="Cart" src="https://github.com/user-attachments/assets/6ad1c579-771f-438b-ada3-6708014d1212" /> |
+| <img width="575" height="1280" alt="Login" src="https://github.com/user-attachments/assets/762ff76e-926d-49a6-b76d-4ae488fe9b22" /> | <img width="575" height="1280" alt="Home" src="https://github.com/user-attachments/assets/6e18b3c6-c272-4c66-8a05-629724fd7a96" /> | <img width="575" height="1280" alt="Details" src="https://github.com/user-attachments/assets/6c7835b3-f073-42fc-bbc8-6dd70a4a5d97" />| <img width="575" height="1280" alt="Cart" src="https://github.com/user-attachments/assets/6ad1c579-771f-438b-ada3-6708014d1212" /> |
+
+
+
 
 | <img src="https://via.placeholder.com/200x400.png?text=Login+Screen" width="200"> | <img src="https://via.placeholder.com/200x400.png?text=Home+Screen" width="200"> | <img src="https://via.placeholder.com/200x400.png?text=Details+Screen" width="200"> | <img src="https://via.placeholder.com/200x400.png?text=Cart+Screen" width="200"> |
 
